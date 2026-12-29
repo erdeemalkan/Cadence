@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" rx="24" fill="#0c1f18"/>
+  <rect x="24" y="24" width="852" height="472" rx="18" fill="#112b21" stroke="#37755c" stroke-width="2"/>
+  <text x="56" y="112" fill="#edf7f2" font-family="-apple-system, sans-serif" font-size="30" font-weight="700">Cadence</text>
+  <text x="56" y="140" fill="#8cb09f" font-family="-apple-system, sans-serif" font-size="16">Rhythm in every frame.</text>
+  <rect x="650" y="92" width="128" height="32" rx="16" fill="#16382b" stroke="#7be0ad"/>
+  <text x="670" y="113" fill="#edf7f2" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">Requirements</text>
+  <rect x="788" y="92" width="52" height="32" rx="16" fill="#0a1712" stroke="#37755c"/>
+  <text x="801" y="113" fill="#7be0ad" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">v1.0</text>
+  <rect x="56" y="196" width="628" height="46" rx="10" fill="#091611" stroke="#37755c"/>
+  <text x="76" y="225" fill="#9fc2b2" font-family="Menlo, monospace" font-size="14">/Volumes/Media/Archive/2026</text>
+  <rect x="698" y="196" width="142" height="46" rx="10" fill="#15372a" stroke="#37755c"/>
+  <text x="719" y="225" fill="#edf7f2" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">Choose Folder</text>
+  <rect x="56" y="256" width="628" height="46" rx="10" fill="#091611" stroke="#37755c"/>
+  <text x="76" y="285" fill="#9fc2b2" font-family="Menlo, monospace" font-size="14">Prefix (optional, e.g. Photo)</text>
+  <rect x="698" y="256" width="142" height="46" rx="10" fill="#15372a" stroke="#37755c"/>
+  <text x="718" y="285" fill="#edf7f2" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">Photos First</text>
+  <rect x="56" y="324" width="784" height="56" rx="12" fill="#7be0ad"/>
+  <text x="424" y="359" fill="#0c2419" font-family="-apple-system, sans-serif" font-size="18" font-weight="700">Start</text>
+  <circle cx="64" cy="422" r="6" fill="#7be0ad"/>
+  <text x="80" y="427" fill="#9fc2b2" font-family="-apple-system, sans-serif" font-size="14">Ready</text>
+  <rect x="628" y="404" width="96" height="34" rx="8" fill="#15372a" stroke="#37755c"/>
+  <text x="647" y="426" fill="#edf7f2" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">Copy Log</text>
+  <rect x="734" y="404" width="106" height="34" rx="8" fill="#15372a" stroke="#7be0ad"/>
+  <text x="752" y="426" fill="#7be0ad" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">Live Log</text>
+</svg>
